@@ -78,5 +78,5 @@ I specialise in turning raw data into **meaningful insights** through data analy
 ### 📈 GitHub and LeetCode stats
 
 [![Harishsuthagar's GitHub activity graph](https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Harishsuthagar&theme=github-dark&bg_color=000000&line=0abd37&point=ffffff&color=ffffff&title_color=ffffff&area_color=ffffff&area=true)](https://github.com/ashutosh00710/github-readme-activity-graph)
-**Harishsuthagar/Harishsuthagar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+
 
