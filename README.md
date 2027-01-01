@@ -70,7 +70,7 @@ I specialise in turning raw data into **meaningful insights** through data analy
 
 ### 🛠️ Tools I use
 
-<img width="48" height="48" src="https://img.icons8.com/fluency/48/microsoft-excel-2025.png" alt="microsoft-excel-2025"/> <img width="48" height="48" src="https://img.icons8.com/color/48/power-bi-2021.png" alt="power-bi-2021"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/sql.png" alt="sql"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/microsoft-word-2025.png" alt="microsoft-word-2025"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/microsoft-powerpoint-2025--v1.png" alt="microsoft-powerpoint-2025--v1"/> 
+<img width="48" height="48" src="https://img.icons8.com/fluency/48/microsoft-excel-2025.png" alt="microsoft-excel-2025"/> <img width="48" height="48" src="https://img.icons8.com/color/48/power-bi-2021.png" alt="power-bi-2021"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/sql.png" alt="sql"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/microsoft-word-2025.png" alt="microsoft-word-2025"/> <img width="48" height="48" src="https://img.icons8.com/fluency/48/microsoft-powerpoint-2025--v1.png" alt="microsoft-powerpoint-2025--v1"/> <img width="48" height="48" src="https://img.icons8.com/color/48/visual-studio-code-2019.png" alt="visual-studio-code-2019"/> <img width="48" height="48" src="https://img.icons8.com/color/48/git.png" alt="git"/>
 
 
 
