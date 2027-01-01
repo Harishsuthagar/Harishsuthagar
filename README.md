@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <h1 align="center">Hi, I’m Harishsuthagar 👋</h1>
-<h3 align="center">Data Analyst | Excel · SQL · Power BI · Python</h3>
+<h3 align="center">Data Analyst | Power BI Developer| Excel | SQL | Power BI | Python</h3>
 
 ---
 
